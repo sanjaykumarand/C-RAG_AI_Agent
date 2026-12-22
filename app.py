@@ -2,7 +2,7 @@ import streamlit as st, pandas as pd, json
 from rag import app, naive
 
 st.title("Self-Correcting Agentic RAG")
-st.markdown("CRAG Trained by [SanjayKumaran](https://sanjaykumaran.vercel.app/asm.html)")
+st.markdown("C-RAG Trained & built by [SanjayKumaran](https://sanjaykumaran.vercel.app/)")
 chat, dash = st.tabs(["Ask", "Evaluation"])
 
 with chat:
