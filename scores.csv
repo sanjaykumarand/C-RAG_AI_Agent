@@ -1,0 +1,3 @@
+pipeline,faithfulness,answer_relevancy,llm_context_precision_with_reference,context_recall,refusal_rate
+agentic,,0.6744811056541552,0.9999999999166667,0.9745238095238096,0.9
+naive,,0.8354810924782259,0.8055555555287036,0.7788351998878315,1.0

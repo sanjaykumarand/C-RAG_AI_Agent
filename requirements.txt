@@ -1,0 +1,9 @@
+langgraph
+langchain-groq
+langchain-community<0.4
+langchain-text-splitters
+fastembed
+pypdf
+ddgs
+streamlit
+pandas
